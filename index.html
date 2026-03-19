@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Our Love Quest ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="game">
+
+  <!-- Start Screen -->
+  <div class="screen active" id="start">
+    <h1>Our Love Quest ❤️</h1>
+    <p>Are u ready?</p>
+    <button onclick="goTo('intro')">Start Game</button>
+  </div>
+
+  <!-- Intro -->
+  <div class="screen" id="intro">
+    <h2>U are the cutest girl in the world 💖</h2>
+    <p>And someone is thinking about u...</p>
+    <button onclick="goTo('choice1')">Continue</button>
+  </div>
+
+  <!-- Choice -->
+  <div class="screen" id="choice1">
+    <h2>It's late at night.U miss me...</h2>
+    <p>What do u do?</p>
+    <button onclick="goTo('call')">Call him 📞</button>
+    <button onclick="goTo('chat')">Read old chats 💬</button>
+    <button onclick="goTo('stubborn')">Be stubborn 😤</button>
+  </div>
+
+  <!-- Outcomes -->
+  <div class="screen" id="call">
+    <h2>He smiles instantly ❤️</h2>
+    <p>He was waiting for ur call.</p>
+    <button onclick="goTo('memory')">Continue</button>
+  </div>
+
+  <div class="screen" id="chat">
+  <h2>U scroll through old chats 💬</h2>
+  <p>This was the moment I knew I loved u...</p>
+
+  <img src="assets/chat.png" class="game-img">
+
+  <button onclick="goTo('memory')">Continue</button>
+  </div>
+
+  <div class="screen" id="stubborn">
+    <h2>U try to act strong 😤</h2>
+    <p>But u still miss him...</p>
+    <button onclick="goTo('memory')">Continue</button>
+  </div>
+
+  <!-- Memory -->
+  <div class="screen" id="memory">
+    <h2>💖 Memory Unlocked</h2>
+    <p>This is one of my favorite moments with u.</p>
+    <button onclick="goTo('quiz')">Continue</button>
+  </div>
+
+  <!-- Quiz -->
+  <div class="screen" id="quiz">
+    <h2>How well do u know us? 😏</h2>
+    <p>Who said "I love u" first?</p>
+    <button onclick="correctAnswer()">U 😌</button>
+    <button onclick="wrongAnswer()">Me 😏</button>
+  </div>
+
+  <!-- Result -->
+  <div class="screen" id="result">
+    <h2 id="resultText"></h2>
+    <button onclick="goTo('final')">Final Mission</button>
+  </div>
+
+  <!-- Final -->
+  <div class="screen" id="final">
+    <h2>Find the hidden love message 💌</h2>
+    <button onclick="wrongAnswer()">This one</button>
+    <button onclick="goTo('ending')">This one 👀</button>
+    <button onclick="wrongAnswer()">Definitely this</button>
+  </div>
+
+  <!-- Ending -->
+  <div class="screen" id="ending">
+    <h1>I choose u. Always. ❤️</h1>
+    <p>No matter the distance...</p>
+    <p>I love u 💖</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
